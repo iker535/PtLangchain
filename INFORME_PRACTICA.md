@@ -2,9 +2,9 @@
 
 ## 1. Identificación de los miembros del equipo
 
-- **Alumno:** [Nombre Completo]
-- **Reparto del trabajo:** Al realizarse de forma individual, todo el trabajo ha sido desarrollado por el mismo integrante, dividido en las siguientes fases:
-  1. Configuración del entorno virtual, dependencias (`requirements.txt`) y conexión con la API de Google Gemini mediante `python-dotenv` y `init_chat_model`.
+- **Alumno:** iker fente
+- **trabajo:** 
+  1. Configuración del entorno virtual, dependencias  y conexión con la API de Google Gemini mediante `python-dotenv` y `init_chat_model`.
   2. Estudio teórico de los tipos de modelos, técnicas de *prompting* y evaluación de LLMs.
   3. Implementación de los scripts de consola: chatbot con memoria (`chatbot.py`) y los tres patrones de flujo de trabajo (`workflow_patterns_chains.py`, `workflow_patterns_router.py` y `workflow_patterns_parallelization.py`).
   4. Diseño de la aplicación combinada de estudio en consola (`app.py`) y su adaptación a interfaz web con Streamlit (`gui_app.py`).
